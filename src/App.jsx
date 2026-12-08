@@ -27,7 +27,7 @@ import { getSession, signInWithMobile, signOut } from './services/auth'
 function RequireAuth({ children }) {
   return getSession() ? children : <Navigate to="/" replace />
 }
-
+//commont adding 
 export default function App() {
   const navigate = useNavigate()
   const location = useLocation()
