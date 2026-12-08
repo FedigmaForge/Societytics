@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+.email-page { display: flex; min-height: 100vh; }
+.email-left { flex: 1; background: #0a2a24; color: white; padding: 35px 40px; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.email-logo { display: flex; align-items: center; gap: 12px; font-weight: bold; font-size: 17px; }
+.logo-box { width: 38px; height: 38px; background: #c19a2e; color: #0a2a24; border-radius: 9px; display: flex; justify-content: center; align-items: center; font-size: 22px; font-weight: bold; }
+.email-left h1 { font-size: 36px; line-height: 1.25; margin-top: 110px; font-weight: 700; color: #d9d9d9; }
+.email-left p { color: #7a8f88; margin-top: 18px; line-height: 1.6; max-width: 380px; font-size: 14px; }
+.buildings { display: flex; align-items: flex-end; gap: 18px; position: absolute; bottom: 0; left: 55px; right: 45px; }
+.buildings div { background: #143f36; flex: 1; background-image: radial-gradient(#c19a2e 1.2px, transparent 1.2px); background-size: 16px 16px; background-position: 10px 10px; }
+.buildings .b1 { height: 145px; } .buildings .b2 { height: 235px; } .buildings .b3 { height: 100px; } .buildings .b4 { height: 170px; }
+.email-right { flex: 1.05; background: #cfcfcf; display: flex; flex-direction: column; justify-content: space-between; padding: 40px; }
+.email-right-inner { max-width: 400px; margin: auto; width: 100%; }
+.email-right h2 { font-size: 27px; margin-bottom: 10px; }
+.email-desc { color: #444; font-size: 14px; line-height: 1.5; margin-bottom: 25px; }
+.email-label { display: block; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+.email-input { width: 100%; height: 46px; border: 1px solid #9a9a9a; border-radius: 8px; background: transparent; padding: 0 12px; outline: none; font-size: 14px; margin-bottom: 18px; }
+.pass-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.pass-row .email-label { margin-bottom: 0; }
+.forgot { color: #0d5c45; font-weight: 700; font-size: 13px; cursor: pointer; }
+.pass-input { display: flex; align-items: center; border: 1px solid #9a9a9a; border-radius: 8px; height: 46px; padding: 0 12px; }
+.pass-input input { border: none; outline: none; flex: 1; background: transparent; font-size: 14px; }
+.pass-input span { cursor: pointer; }
+.info-box { display: flex; gap: 10px; background: #e8ddc0; padding: 14px; border-radius: 10px; margin: 20px 0; font-size: 13px; line-height: 1.5; color: #333; }
+.signin-btn { width: 100%; height: 48px; background: #0d5c45; color: white; border: none; border-radius: 9px; font-size: 15px; cursor: pointer; }
+.otp-instead-btn { width: 100%; height: 46px; background: transparent; border: 1px solid #a8a8a8; border-radius: 9px; cursor: pointer; font-size: 13px; font-weight: 700; margin-top: 12px; }
+.email-footer { text-align: center; font-size: 12.5px; color: #333; line-height: 1.6; max-width: 400px; margin: 0 auto; }
+@media (max-width: 768px) { .email-page { flex-direction: column; } .buildings { display: none; } .email-left h1 { font-size: 26px; margin-top: 40px; } }

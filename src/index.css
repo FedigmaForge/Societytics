@@ -1,0 +1,9 @@
+/* A button that looks like a text link. :where() keeps it easy to override. */
+:where(.link-button) {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}

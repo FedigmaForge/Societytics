@@ -1,0 +1,354 @@
+
+/* SECURITY GUARD SIGN-UP PAGE */
+
+.guard-signup-page {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+}
+
+/* LEFT SECTION */
+
+.guard-signup-left {
+  width: 44%;
+  background: #08372f;
+  color: white;
+  padding: 45px 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.guard-signup-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.guard-signup-logo {
+  width: 43px;
+  height: 43px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guard-signup-logo svg {
+  width: 25px;
+  height: 25px;
+}
+
+.guard-signup-brand h2 {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+/* LEFT CONTENT */
+
+.guard-signup-left-content {
+  max-width: 430px;
+  margin: 60px auto;
+}
+
+.guard-signup-label {
+  color: #9ed9c5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.guard-signup-left-content h1 {
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.guard-signup-left-content > p {
+  color: #d0e0da;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.guard-signup-info {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  margin-top: 25px;
+}
+
+.guard-signup-info-icon {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  background: #ffffff;
+  color: #08372f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.guard-signup-info h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.guard-signup-info p {
+  color: #c5d9d1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.guard-signup-footer {
+  color: #b5ccc3;
+  font-size: 12px;
+}
+
+/* RIGHT SECTION */
+
+.guard-signup-right {
+  width: 56%;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 25px;
+}
+
+.guard-signup-form-container {
+  width: 100%;
+  max-width: 440px;
+}
+
+/* FORM HEADING */
+
+.guard-signup-heading {
+  margin-bottom: 25px;
+}
+
+.guard-signup-heading span {
+  color: #16836c;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.guard-signup-heading h1 {
+  color: #172d28;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.guard-signup-heading p {
+  color: #737d79;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* INPUT FIELDS */
+
+.guard-signup-field {
+  margin-bottom: 17px;
+}
+
+.guard-signup-field label {
+  display: block;
+  color: #253c35;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.guard-signup-field input {
+  width: 100%;
+  height: 46px;
+  border: 1px solid #d9e1dd;
+  border-radius: 7px;
+  padding: 0 13px;
+  font-size: 14px;
+  outline: none;
+  color: #253c35;
+  background: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.guard-signup-field input:focus {
+  border-color: #16836c;
+  box-shadow: 0 0 0 3px rgba(22, 131, 108, 0.1);
+}
+
+.guard-signup-field input::placeholder {
+  color: #a0aaa5;
+}
+
+/* MOBILE INPUT */
+
+.guard-signup-mobile-input {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  border: 1px solid #d9e1dd;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.guard-signup-mobile-input:focus-within {
+  border-color: #16836c;
+  box-shadow: 0 0 0 3px rgba(22, 131, 108, 0.1);
+}
+
+.guard-signup-mobile-input span {
+  padding: 0 12px;
+  color: #344b42;
+  font-size: 14px;
+  border-right: 1px solid #e2e8e4;
+}
+
+.guard-signup-mobile-input input {
+  border: none;
+  box-shadow: none;
+  height: 44px;
+  flex: 1;
+}
+
+.guard-signup-mobile-input input:focus {
+  box-shadow: none;
+}
+
+/* MESSAGE */
+
+.guard-signup-message {
+  padding: 11px 13px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.guard-signup-message.error {
+  background: #fff0f0;
+  color: #c62828;
+  border: 1px solid #f2caca;
+}
+
+.guard-signup-message.success {
+  background: #eaf7ef;
+  color: #237443;
+  border: 1px solid #c6e8d0;
+}
+
+/* REGISTER BUTTON */
+
+.guard-signup-register-button {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 7px;
+  background: #08372f;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background 0.2s;
+}
+
+.guard-signup-register-button:hover {
+  background: #105344;
+}
+
+/* LOGIN LINK */
+
+.guard-signup-login-link {
+  text-align: center;
+  margin-top: 23px;
+  color: #66736d;
+  font-size: 13px;
+}
+
+.guard-signup-login-link button {
+  color: #08765e;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.guard-signup-login-link button:hover {
+  text-decoration: underline;
+}
+
+.guard-signup-note {
+  text-align: center;
+  color: #929b96;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+  .guard-signup-left {
+    padding: 35px 30px;
+  }
+
+  .guard-signup-left-content h1 {
+    font-size: 34px;
+  }
+
+  .guard-signup-right {
+    padding: 30px 20px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+  .guard-signup-page {
+    flex-direction: column;
+  }
+
+  .guard-signup-left {
+    width: 100%;
+    padding: 25px 22px;
+  }
+
+  .guard-signup-left-content {
+    margin: 35px 0 20px;
+  }
+
+  .guard-signup-left-content h1 {
+    font-size: 30px;
+  }
+
+  .guard-signup-left-content > p {
+    margin-bottom: 20px;
+  }
+
+  .guard-signup-info {
+    margin-top: 17px;
+  }
+
+  .guard-signup-footer {
+    margin-top: 20px;
+  }
+
+  .guard-signup-right {
+    width: 100%;
+    padding: 35px 22px;
+  }
+
+  .guard-signup-form-container {
+    max-width: 100%;
+  }
+
+  .guard-signup-heading h1 {
+    font-size: 26px;
+  }
+}

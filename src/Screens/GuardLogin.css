@@ -1,0 +1,22 @@
+.guard-container { display: flex; min-height: 100vh; font-family: sans-serif; }
+.guard-left { flex: 1; background: #0B3D2E; color: white; padding: 40px; display: flex; flex-direction: column; justify-content: space-between; }
+.guard-logo { display: flex; align-items: center; gap: 10px; }
+.guard-logo-icon { background: #E9C46A; padding: 10px; border-radius: 10px; }
+.guard-left h1 { font-size: 42px; line-height: 1.2; }
+.guard-left-text { color: #D1D5DB; margin-top: 15px; }
+.guard-copyright { font-size: 12px; }
+.guard-right { flex: 1; padding: 50px; max-width: 600px; margin: auto; }
+.guard-back { color: #0F766E; cursor: pointer; font-weight: 600; }
+.guard-label { color: #0F766E; letter-spacing: 2px; font-size: 12px; font-weight: bold; margin-top: 20px; }
+.guard-title { font-size: 36px; margin: 5px 0; }
+.guard-subtitle { color: #666; margin-bottom: 25px; }
+.guard-input { width: 100%; padding: 12px; margin: 8px 0 15px; border-radius: 8px; border: 1px solid #ddd; box-sizing: border-box; }
+.guard-mobile-row { display: flex; margin: 8px 0 15px; }
+.guard-prefix { padding: 12px; border: 1px solid #ddd; border-right: none; border-radius: 8px 0 0 8px; background: #f9f9f9; }
+.guard-input-mobile { flex: 1; padding: 12px; border-radius: 0 8px 8px 0; border: 1px solid #ddd; }
+.guard-pass-row { display: flex; margin: 8px 0 20px; }
+.guard-input-pass { flex: 1; padding: 12px; border-radius: 8px 0 0 8px; border: 1px solid #ddd; }
+.guard-show-btn { padding: 0 15px; border: 1px solid #ddd; border-left: none; border-radius: 0 8px 8px 0; background: white; color: #0F766E; cursor: pointer; }
+.guard-login-btn { width: 100%; padding: 14px; background: #0F766E; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: 600; }
+.guard-signup-row { margin-top: 15px; text-align: center; font-size: 14px; }
+.guard-secure { background: #E6F4F1; padding: 12px; border-radius: 8px; margin-top: 20px; font-size: 13px; }
