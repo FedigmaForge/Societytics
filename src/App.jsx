@@ -3,7 +3,7 @@ import { Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-
 import Login from './Screens/Login'
 import OTP from './Screens/OTP'
 import EmailLogin from './Screens/EmailLogin'
-import Dashboard from './Screens/Dashboard'
+import Dashboard from './Screens/Dashboard' 
 import PrivacyPolicy from './Screens/PrivacyPolicy'
 import TermsOfUse from './Screens/TermsOfUse'
 import GuardLogin from './Screens/GuardLogin'
