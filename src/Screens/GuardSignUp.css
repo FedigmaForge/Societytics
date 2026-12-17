@@ -2,9 +2,9 @@
 /* SECURITY GUARD SIGN-UP PAGE */
 
 .guard-signup-page {
-  display: flex;
-  min-height: 100vh;
-  width: 100%;
+  display:flex;
+  min-height: 90vh;
+  width:100%;
   font-family: Arial, Helvetica, sans-serif;
   background: #ffffff;
 }
@@ -12,8 +12,8 @@
 /* LEFT SECTION */
 
 .guard-signup-left {
-  width: 44%;
-  background: #08372f;
+  width: 50%;
+  background: #0D2F2A;
   color: white;
   padding: 45px 55px;
   display: flex;
@@ -250,7 +250,7 @@
   height: 48px;
   border: none;
   border-radius: 7px;
-  background: #08372f;
+  background: #0B6E5B;
   color: white;
   font-size: 15px;
   font-weight: 600;

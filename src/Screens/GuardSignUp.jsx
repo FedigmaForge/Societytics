@@ -141,7 +141,6 @@ function GuardSignUp({ onBack }) {
         <div className="guard-signup-form-container">
 
           <div className="guard-signup-heading">
-            <span>NEW GUARD ACCOUNT</span>
 
             <h1>Create Account</h1>
 
