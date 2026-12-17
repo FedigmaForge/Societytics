@@ -32,15 +32,21 @@ import "./GuardLogin.css";
 
   return (
     <div className="guard-container">
-      {/* LEFT SIDE */}
+           {/* LEFT SIDE */}
       <div className="guard-left">
         <div className="guard-logo">
-          <div className="guard-logo-icon">🏠</div>
+<div className="guard-logo-icon">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M3 21h18" />
+    <path d="M5 21V7l7-4 7 4v14" />
+    <path d="M9 21v-6h6v6" />
+  </svg>
+</div>
           <h2>Society</h2>
         </div>
         <div>
           <h1>Join Your<br />Society Today</h1>
-          <p className="guard-left-text">Create an account to access community services, stay informed and connect with your society.</p>
+          <p className="guard-left-text">Create an account to access community services, stay</p>
         </div>
         <p className="guard-copyright">© 2026 Society Management. All rights reserved</p>
       </div>
@@ -48,7 +54,6 @@ import "./GuardLogin.css";
       {/* RIGHT SIDE */}
       <div className="guard-right">
         <p onClick={onBack} className="guard-back">← Back to Sign In</p>
-        <p className="guard-label">GUARD LOGIN</p>
         <h1 className="guard-title">Guard Sign In</h1>
         <p className="guard-subtitle">Login as guard to get started</p>
 

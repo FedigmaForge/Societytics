@@ -1,11 +1,11 @@
 .guard-container { display: flex; min-height: 100vh; font-family: sans-serif; }
-.guard-left { flex: 1; background: #0B3D2E; color: white; padding: 40px; display: flex; flex-direction: column; justify-content: space-between; }
+.guard-left { flex: 1; width: 50%; background: #0B3D2E; color: white; padding: 40px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; }
 .guard-logo { display: flex; align-items: center; gap: 10px; }
 .guard-logo-icon { background: #E9C46A; padding: 10px; border-radius: 10px; }
 .guard-left h1 { font-size: 42px; line-height: 1.2; }
 .guard-left-text { color: #D1D5DB; margin-top: 15px; }
 .guard-copyright { font-size: 12px; }
-.guard-right { flex: 1; padding: 50px; max-width: 600px; margin: auto; }
+.guard-right { flex: 1; width: 50%; padding: 50px; display: flex; flex-direction: column; justify-content: center; box-sizing: border-box; }
 .guard-back { color: #0F766E; cursor: pointer; font-weight: 600; }
 .guard-label { color: #0F766E; letter-spacing: 2px; font-size: 12px; font-weight: bold; margin-top: 20px; }
 .guard-title { font-size: 36px; margin: 5px 0; }
