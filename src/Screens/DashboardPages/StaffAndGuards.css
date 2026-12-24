@@ -1,0 +1,462 @@
+
+/* MAIN STAFF PAGE */
+
+.staff-page {
+  padding: 25px 30px;
+  background: #f5f8f7;
+  min-height: calc(100vh - 65px);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #182a25;
+}
+
+/* PAGE HEADER */
+
+.staff-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.staff-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.staff-header p {
+  font-size: 14px;
+  color: #66736e;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ADD STAFF BUTTON */
+
+.staff-add-btn {
+  background: #086b57;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.staff-add-btn:hover {
+  background: #075443;
+}
+
+/* FILTER BUTTONS */
+
+.staff-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.staff-filter-btn {
+  padding: 9px 14px;
+  border: 1px solid #dce3df;
+  border-radius: 25px;
+  background: #ffffff;
+  color: #26332f;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.staff-filter-btn:hover {
+  background: #e8f2ed;
+}
+
+.staff-filter-btn.active {
+  background: #0d2f2a;
+  color: white;
+  border-color: #0d2f2a;
+}
+
+/* TABLE AND DETAILS LAYOUT */
+
+.staff-content {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(240px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* TABLE CARD */
+
+.staff-table-card {
+  background: white;
+  border: 1px solid #dce3df;
+  border-radius: 14px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.staff-table-scroll {
+  overflow-x: auto;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.staff-table th {
+  background: #f3f6f4;
+  padding: 12px 15px;
+  font-size: 12px;
+  color: #5c6963;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.staff-table td {
+  padding: 14px 15px;
+  border-bottom: 1px solid #edf0ee;
+  font-size: 13px;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
+.staff-table td strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.staff-table td small {
+  display: block;
+  font-size: 12px;
+  color: #6a7771;
+  margin-top: 3px;
+}
+
+.staff-table tbody tr {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.staff-table tbody tr:hover {
+  background: #f2f7f4;
+}
+
+.staff-table tbody tr.staff-selected-row {
+  background: #eaf3ef;
+}
+
+/* STATUS LABELS */
+
+.staff-status {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.staff-status.on-shift {
+  background: #dcefe7;
+  color: #17634f;
+}
+
+.staff-status.off-duty {
+  background: #f0f3f1;
+  color: #5f6b65;
+}
+
+.staff-status.paused {
+  background: #fff0ee;
+  color: #b43d32;
+}
+
+.staff-table-footer {
+  padding: 12px 15px;
+  color: #68756e;
+  font-size: 12px;
+}
+
+.staff-table td.staff-empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #68756e;
+}
+
+/* RIGHT DETAILS CARD */
+
+.staff-details-card {
+  background: white;
+  border: 1px solid #dce3df;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+/* STAFF PROFILE */
+
+.staff-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.staff-avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #0d2f2a;
+  color: #f4bd3f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.staff-profile h3 {
+  font-size: 16px;
+  margin: 0 0 4px;
+}
+
+.staff-profile p {
+  font-size: 12px;
+  color: #68756e;
+  margin: 3px 0;
+}
+
+/* GATE SECTION */
+
+.staff-gate-section {
+  margin-bottom: 18px;
+}
+
+.staff-gate-section h4,
+.staff-shift-section h4 {
+  font-size: 13px;
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.staff-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.staff-checkbox input {
+  width: 16px;
+  height: 16px;
+  accent-color: #086b57;
+  cursor: pointer;
+  margin: 0;
+}
+
+/* SHIFT DETAILS */
+
+.staff-shift-section p {
+  font-size: 13px;
+  margin: 0 0 6px;
+}
+
+.staff-shift-section small {
+  font-size: 12px;
+  color: #68756e;
+}
+
+.staff-details-card hr {
+  border: none;
+  border-top: 1px solid #e6ebe8;
+  margin: 18px 0;
+}
+
+/* RESET PIN BUTTON */
+
+.staff-reset-btn {
+  width: 100%;
+  padding: 12px;
+  background: white;
+  border: 1px solid #d4ddd8;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.staff-reset-btn:hover {
+  background: #f3f6f4;
+}
+
+.staff-pin-info {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #68756e;
+  margin: 10px 0;
+}
+
+/* PAUSE ACCESS BUTTON */
+
+.staff-access-btn {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 14px 10px;
+  color: #b43d32;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.staff-access-btn:hover {
+  background: #fff0ee;
+}
+
+.staff-access-btn.resume {
+  color: #086b57;
+}
+
+.staff-access-btn.resume:hover {
+  background: #eaf3ef;
+}
+
+/* ADD STAFF MODAL */
+
+.staff-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.staff-modal {
+  width: 450px;
+  max-width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.staff-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.staff-modal-header h2 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.staff-modal-header button {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  color: #68756e;
+}
+
+.staff-modal form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.staff-modal form input,
+.staff-modal form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #d4ddd8;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 16px;
+  background: white;
+  outline: none;
+}
+
+.staff-modal form input:focus,
+.staff-modal form select:focus {
+  border-color: #086b57;
+}
+
+.staff-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.staff-cancel-btn {
+  padding: 12px 18px;
+  border: 1px solid #d4ddd8;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .staff-content {
+    grid-template-columns: 1fr;
+  }
+
+  .staff-page {
+    padding: 20px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .staff-page {
+    padding: 15px;
+  }
+
+  .staff-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .staff-header h1 {
+    font-size: 23px;
+  }
+
+  .staff-header p {
+    font-size: 13px;
+  }
+
+  .staff-table {
+    min-width: 600px;
+  }
+
+  .staff-filter-btn {
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+
+  .staff-modal {
+    padding: 18px;
+  }
+}

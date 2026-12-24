@@ -15,7 +15,7 @@ import Home from './Screens/Home'
 import Overview from './Screens/DashboardPages/Overview'
 import Visitors from './Screens/DashboardPages/Visitors'
 import Residents from './Screens/DashboardPages/Residents'
-import Staff from './Screens/DashboardPages/Staff'
+import StaffAndGuards from "./Screens/DashboardPages/StaffAndGuards"
 import Helpdesk from './Screens/DashboardPages/Helpdesk'
 import SocietySetup from './Screens/DashboardPages/SocietySetup'
 import Gates from './Screens/DashboardPages/Gates'
@@ -151,7 +151,7 @@ export default function App() {
         <Route index element={<Overview />} />
         <Route path="visitors" element={<Visitors />} />
         <Route path="residents" element={<Residents />} />
-        <Route path="staff" element={<Staff />} />
+        <Route path="staff" element={<StaffAndGuards />} />
         <Route path="helpdesk" element={<Helpdesk />} />
         <Route path="setup" element={<SocietySetup />} />
         <Route path="gates" element={<Gates />} />
