@@ -18,7 +18,7 @@ import Residents from './Screens/DashboardPages/Residents'
 import StaffAndGuards from "./Screens/DashboardPages/StaffAndGuards"
 import Helpdesk from './Screens/DashboardPages/Helpdesk'
 import SocietySetup from './Screens/DashboardPages/SocietySetup'
-import Gates from './Screens/DashboardPages/Gates'
+import Gates from './Screens/GatesDevicesNew'
 import Roles from './Screens/DashboardPages/Roles'
 import Profile from './Screens/DashboardPages/Profile'
 import { getSession, signInWithMobile, signOut } from './services/auth'
