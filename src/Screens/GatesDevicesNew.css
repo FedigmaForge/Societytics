@@ -1,0 +1,54 @@
+/* M-42 - Gates and devices - Reference colors */
+.m42-page { padding: 6px 4px; font-family: Inter, Arial, sans-serif; color: #14211E; background: #FFFFFF; }
+.m42-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+.m42-head h1 { margin: 0; font-size: 28px; font-weight: 700; color: #14211E; }
+.m42-head p { margin: 6px 0 0; color: #51615B; font-size: 14px; line-height: 1.5; max-width: 620px; }
+.m42-add-gate { background: #0B6E5B; color: #fff; border: none; padding: 11px 18px; border-radius: 10px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+
+.m42-layout { display: grid; grid-template-columns: 1fr 340px; gap: 18px; align-items: start; }
+.m42-left { display: flex; flex-direction: column; gap: 14px; }
+
+.m42-gate-card { background: #fff; border: 1px solid #DBE3DF; border-radius: 14px; padding: 18px; }
+.m42-gate-card.open { border-color: #DBE3DF; }
+.m42-gate-top { display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+.m42-gate-top h3, .m42-gate-row h3 { margin: 0; font-size: 17px; font-weight: 700; }
+.m42-tag { background: #E9EFEA; color: #51615B; font-size: 12px; font-weight: 500; padding: 4px 9px; border-radius: 20px; margin-left: 6px; }
+.m42-tag.light { background: #F2F5F3; }
+.m42-edit { background: #fff; border: 1px solid #DBE3DF; padding: 8px 14px; border-radius: 9px; cursor: pointer; font-weight: 600; font-size: 13px; }
+
+.m42-table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+.m42-table th { text-align: left; padding: 10px 8px; color: #51615B; font-size: 12px; font-weight: 600; border-bottom: 1px solid #DBE3DF; }
+.m42-table td { padding: 13px 8px; border-bottom: 1px solid #EEF2F0; vertical-align: middle; }
+.m42-pill { padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+.m42-pill.green { background: #E6F4EE; color: #0B6E5B; }
+.m42-pill.amber { background: #FFF4D6; color: #7A5A00; }
+.m42-setup { background: #0B6E5B; color: #fff; border: none; padding: 7px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.m42-note { color: #51615B; font-size: 13px; margin: 14px 0 0; }
+
+.m42-gate-row { display: flex; justify-content: space-between; align-items: center; }
+.m42-warn { color: #9B3E1C; font-size: 13px; font-weight: 600; }
+.m42-ok { color: #0B6E5B; font-size: 13px; font-weight: 600; }
+
+.m42-right { background: #fff; border: 1px solid #DBE3DF; border-radius: 14px; padding: 18px; }
+.m42-right h3 { margin: 0 0 12px; font-size: 17px; }
+.m42-steps { padding-left: 18px; color: #14211E; font-size: 14px; line-height: 1.6; margin: 0 0 14px; }
+.m42-code-box { background: #F2F5F3; border: 1px dashed #DBE3DF; border-radius: 12px; padding: 18px; text-align: center; }
+.m42-code { font-size: 32px; font-weight: 800; letter-spacing: 4px; color: #0D2F2A; }
+.m42-code-box p { margin: 8px 0 0; color: #51615B; font-size: 13px; }
+.m42-small { color: #51615B; font-size: 13px; line-height: 1.5; }
+.m42-new-code { width: 100%; background: #0D2F2A; color: #fff; border: none; padding: 11px; border-radius: 10px; font-weight: 600; cursor: pointer; margin: 10px 0 16px; }
+.m42-lost { background: #FFF8E6; border: 1px solid #F2B833; border-radius: 12px; padding: 14px; font-size: 13px; line-height: 1.5; }
+.m42-lost p { margin: 6px 0 0; color: #51615B; }
+
+.m42-modal-bg { position: fixed; inset: 0; background: rgba(13,47,42,0.45); display: flex; align-items: center; justify-content: center; z-index: 99; }
+.m42-modal { background: #fff; padding: 20px; border-radius: 14px; width: 360px; display: flex; flex-direction: column; gap: 10px; }
+.m42-modal input, .m42-modal select { padding: 11px; border: 1px solid #DBE3DF; border-radius: 8px; }
+.m42-modal-btns { display: flex; justify-content: flex-end; gap: 10px; margin-top: 6px; }
+.m42-modal-btns .cancel { background: #E9EFEA; border: none; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+.m42-modal-btns .save { background: #0B6E5B; color: #fff; border: none; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+
+@media (max-width: 900px) {
+  .m42-layout { grid-template-columns: 1fr; }
+  .m42-head { flex-direction: column; }
+  .m42-gate-top, .m42-gate-row { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
