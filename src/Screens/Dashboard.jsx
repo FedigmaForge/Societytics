@@ -19,6 +19,7 @@ const menu = [
   { group: "SETUP", items: [
     { label: "Society setup", to: "/dashboard/setup" },
     { label: "Gates and devices", to: "/dashboard/gates" },
+    { label: "Devices and sync", to: "/dashboard/devices-sync" },
     { label: "Roles and permissions", to: "/dashboard/roles" },
   ]},
 ];
