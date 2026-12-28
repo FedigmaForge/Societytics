@@ -19,6 +19,7 @@ import StaffAndGuards from "./Screens/DashboardPages/StaffAndGuards"
 import Helpdesk from './Screens/DashboardPages/Helpdesk'
 import SocietySetup from './Screens/DashboardPages/SocietySetup'
 import Gates from './Screens/GatesDevicesNew'
+import DevicesSync from './Screens/DevicesSync'
 import Roles from './Screens/DashboardPages/Roles'
 import Profile from './Screens/DashboardPages/Profile'
 import { getSession, signInWithMobile, signOut } from './services/auth'
@@ -155,6 +156,7 @@ export default function App() {
         <Route path="helpdesk" element={<Helpdesk />} />
         <Route path="setup" element={<SocietySetup />} />
         <Route path="gates" element={<Gates />} />
+        <Route path="devices-sync" element={<DevicesSync />} />
         <Route path="roles" element={<Roles />} />
         <Route path="profile" element={<Profile />} />
       </Route>
